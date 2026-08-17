@@ -13,12 +13,6 @@
 
 <br>
 
-[colleague.skill](https://github.com/titanwings/colleague-skill) distills **a person** into your agent.<br>
-[master.skill](https://github.com/swaylq/master-skill) distills **an entire industry**.<br>
-[sijiao.skill](https://github.com/swaylq/sijiao-skill) distills **a path that teaches you**.<br>
-
-<br>
-
 The whole ecosystem plays addition —<br>
 awesome lists index thousands of skills, single repos ship 300+.<br>
 **Nobody plays subtraction.**
@@ -36,7 +30,7 @@ and each model generation turns another batch from asset into liability.
 
 <br>
 
-[🚀 Install](#-install) · [✨ Demo](#-demo) · [🧮 How it judges](#-how-it-judges) · [🔍 Why it's safe](#-why-its-safe) · [⭐ Demo audit](#-demo-audit) · [🧬 Lineage](#-lineage)
+[🚀 Install](#-install) · [✨ Demo](#-demo) · [🧮 How it judges](#-how-it-judges) · [🔍 Why it's safe](#-why-its-safe) · [⭐ Demo audit](#-demo-audit)
 
 [**中文 README →**](README.md)
 
@@ -218,19 +212,6 @@ Details in [SKILL.md](SKILL.md), evidence standards in [references/rubric.md](re
 
 ---
 
-## 🧬 Lineage
-
-One family. Three generations of addition, then one of subtraction:
-
-- **[colleague.skill](https://github.com/titanwings/colleague-skill)** — distills what **a specific person** does.
-- **[master.skill](https://github.com/swaylq/master-skill)** — distills **an entire industry's** judgment + workflow + tools.
-- **[sijiao.skill](https://github.com/swaylq/sijiao-skill)** — distills **a path that makes you the expert**.
-- **🧹 danshari.skill** — the first three help you **install more**; this one handles **the metabolism afterwards**: removing what you no longer need.
-
-**The more addition thrives, the more subtraction matters.**
-
----
-
 ## 📂 Structure
 
 ```
@@ -270,10 +251,7 @@ MIT — use it, fork it, delete with it.
 
 <br>
 
-**🧬 colleague.skill** distills **a person**.<br>
-**🎓 master.skill** distills **an industry** — gives you the fish.<br>
-**📖 sijiao.skill** distills **a path** — teaches you to fish.<br>
-**🧹 danshari.skill** throws away **what you no longer need**.<br>
+**The whole ecosystem plays addition. danshari.skill plays subtraction — the more addition thrives, the more subtraction matters.**<br>
 
 <br>
 

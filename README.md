@@ -13,12 +13,6 @@
 
 <br>
 
-[同事.skill](https://github.com/titanwings/colleague-skill) 给你的 agent 蒸一个**人**。<br>
-[大师.skill](https://github.com/swaylq/master-skill) 给它蒸一整个**行业**。<br>
-[私教.skill](https://github.com/swaylq/sijiao-skill) 给它蒸一条**教你学会的路**。<br>
-
-<br>
-
 整个生态都在做加法 ——<br>
 awesome 列表收录上千个 skill，单个仓库敢塞三百多个。<br>
 **没有人做减法。**
@@ -36,7 +30,7 @@ awesome 列表收录上千个 skill，单个仓库敢塞三百多个。<br>
 
 <br>
 
-[🚀 安装](#-安装) · [✨ 效果示例](#-效果示例) · [🧮 怎么判](#-怎么判) · [🔍 凭什么放心](#-凭什么放心) · [⭐ 演示审计](#-演示审计) · [🧬 谱系](#-谱系)
+[🚀 安装](#-安装) · [✨ 效果示例](#-效果示例) · [🧮 怎么判](#-怎么判) · [🔍 凭什么放心](#-凭什么放心) · [⭐ 演示审计](#-演示审计)
 
 [**English README →**](README_en.md)
 
@@ -216,19 +210,6 @@ bash tools/archive.sh --restore <name>      # 一键恢复
 
 ---
 
-## 🧬 谱系
-
-同一个家族，前三代做加法，这一代做减法：
-
-- **[同事.skill](https://github.com/titanwings/colleague-skill)** — 蒸一个**具体的人**做什么。
-- **[大师.skill](https://github.com/swaylq/master-skill)** — 蒸**一整行**的认知 + 工作流 + 工具（**授人以鱼**）。
-- **[私教.skill](https://github.com/swaylq/sijiao-skill)** — 蒸**一条让你自己学会的路**（**授人以渔**）。
-- **🧹 断舍离.skill** — 前三代帮你**装上更多**，它负责**装上之后的代谢**：把不再需要的移除掉。
-
-**加法越繁荣，减法越必要。**
-
----
-
 ## 📂 项目结构
 
 ```
@@ -268,10 +249,7 @@ MIT — 随便用，随便改，随便删。
 
 <br>
 
-**🧬 同事.skill** 蒸一个**具体的人**。<br>
-**🎓 大师.skill** 蒸**一整行**的认知 —— 授人以鱼。<br>
-**📖 私教.skill** 蒸**一条让你学会的路** —— 授人以渔。<br>
-**🧹 断舍离.skill** 把你不再需要的 —— **都扔掉**。<br>
+**整个生态都在做加法。断舍离.skill 做减法 —— 加法越繁荣，减法越必要。**<br>
 
 <br>
 
