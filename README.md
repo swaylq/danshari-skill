@@ -6,6 +6,7 @@
 
 > *「你的模型一直在变强，你的 skill 还堆在 2024。」*
 
+[![Website](https://img.shields.io/badge/%E5%AE%98%E7%BD%91-danshari--skill-1a1a1a)](https://swaylq.github.io/danshari-skill/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-blueviolet)](https://claude.ai/code)
 [![skills.sh](https://img.shields.io/badge/skills.sh-Compatible-green)](https://skills.sh)
@@ -30,7 +31,7 @@ awesome 列表收录上千个 skill，单个仓库敢塞三百多个。<br>
 
 <br>
 
-[🚀 安装](#-安装) · [✨ 效果示例](#-效果示例) · [🧮 怎么判](#-怎么判) · [🔍 凭什么放心](#-凭什么放心) · [⭐ 演示审计](#-演示审计)
+[🌐 官网](https://swaylq.github.io/danshari-skill/) · [🚀 安装](#-安装) · [✨ 效果示例](#-效果示例) · [🧮 怎么判](#-怎么判) · [🔍 凭什么放心](#-凭什么放心) · [⭐ 演示审计](#-演示审计)
 
 [**English README →**](README_en.md)
 

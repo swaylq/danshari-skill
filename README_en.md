@@ -6,6 +6,7 @@
 
 > *"Your model keeps getting stronger. Your skills are still stuck in 2024."*
 
+[![Website](https://img.shields.io/badge/website-danshari--skill-1a1a1a)](https://swaylq.github.io/danshari-skill/en/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-blueviolet)](https://claude.ai/code)
 [![skills.sh](https://img.shields.io/badge/skills.sh-Compatible-green)](https://skills.sh)
@@ -30,7 +31,7 @@ and each model generation turns another batch from asset into liability.
 
 <br>
 
-[🚀 Install](#-install) · [✨ Demo](#-demo) · [🧮 How it judges](#-how-it-judges) · [🔍 Why it's safe](#-why-its-safe) · [⭐ Demo audit](#-demo-audit)
+[🌐 Website](https://swaylq.github.io/danshari-skill/en/) · [🚀 Install](#-install) · [✨ Demo](#-demo) · [🧮 How it judges](#-how-it-judges) · [🔍 Why it's safe](#-why-its-safe) · [⭐ Demo audit](#-demo-audit)
 
 [**中文 README →**](README.md)
 
