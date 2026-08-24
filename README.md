@@ -4,7 +4,7 @@
 
 ### 审计你装的全部 skill，把模型已经会的、harness 已自带的、MCP 已接管的 —— **移除**
 
-> *「你的模型一直在变强，你的 skill 还堆在 2024。」*
+> *「你的模型一直在变强，你的 skill 还停在过去。」*
 
 [![Website](https://img.shields.io/badge/%E5%AE%98%E7%BD%91-danshari--skill-1a1a1a)](https://swaylq.github.io/danshari-skill/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
@@ -16,18 +16,18 @@
 
 整个生态都在做加法 ——<br>
 awesome 列表收录上千个 skill，单个仓库敢塞三百多个。<br>
-**没有人做减法。**
+**没人做减法。**
 
 <br>
 
 但 skill 不是免费的：<br>
-每装一个，每一轮都在付它的 token 税；<br>
-模型每变强一代，就有一批 skill 从资产变成负债。
+每装一个，每一轮都在为它付出更多的 token；<br>
+模型每变强一代，就有一批 skill 从增益变成拖累。
 
 <br>
 
-> **断舍离.skill 是第一个劝你删 skill 的 skill ——**<br>
-> **删的是「教模型做它已经会的事」，留的是「告诉模型它不可能知道的事」。**
+> **断舍离.skill 是一个劝你删掉 skill 的 skill ——**<br>
+> **删的是「模型已经会的 skill」，留的是「模型还不知道的经验和流程」。**
 
 <br>
 
